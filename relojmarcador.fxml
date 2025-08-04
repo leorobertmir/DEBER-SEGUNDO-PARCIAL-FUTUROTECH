@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="512.0" prefWidth="726.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.relojmarcador.futurotech.relojmarcadorController">
+   <children>
+      <Label layoutX="38.0" layoutY="32.0" text="Nombre" />
+      <Label layoutX="19.0" layoutY="107.0" text="Tipo Marcacion" />
+      <TextField fx:id="txtNombre" layoutX="133.0" layoutY="28.0" prefHeight="25.0" prefWidth="395.0" />
+      <ComboBox fx:id="cbxTipoMarcacion" layoutX="140.0" layoutY="112.0" onAction="#seleccionar" prefWidth="150.0" />
+      <Button fx:id="btnRegistrar" layoutX="496.0" layoutY="111.0" mnemonicParsing="false" onAction="#registrar" text="Registrar" />
+      <TableView fx:id="tblmarcacion" layoutX="60.0" layoutY="202.0" prefHeight="200.0" prefWidth="588.0">
+        <columns>
+          <TableColumn fx:id="tcNombre" prefWidth="191.19997787475586" text="Nombre" />
+          <TableColumn fx:id="tcMarcacion" prefWidth="180.8000030517578" text="Marcacion" />
+            <TableColumn fx:id="tcFeRegistro" prefWidth="216.79998779296875" text="Fe Registro" />
+        </columns>
+      </TableView>
+   </children>
+</Pane>
